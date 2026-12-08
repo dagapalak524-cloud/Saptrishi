@@ -1,0 +1,28 @@
+SAPTRISHI WEBSITE — BACKEND FIXED FOR LOCAL TESTING
+
+IMPORTANT: Website ko double-click karke index.html ya VS Code Live Server se mat kholo.
+Backend ke saath website ek hi address par chalegi: http://localhost:3000
+
+1) ZIP extract karo.
+2) Folder saptrishi-website ko VS Code mein open karo.
+3) Node.js 20 ya newer install hona chahiye.
+4) Terminal mein ye commands chalao:
+
+   npm install
+   copy .env.example .env
+   npm run dev
+
+5) Browser mein kholo: http://localhost:3000
+6) Backend check: http://localhost:3000/api/health
+   Expected: {"ok":true,...,"storage":"local-json"}
+7) Admin panel: http://localhost:3000/admin
+
+LOCAL ADMIN LOGIN (first test only):
+Email: admin@saptrishi.local
+Password: ChangeThisToAStrongUniquePassword
+
+Security: .env mein ADMIN_PASSWORD aur JWT_SECRET ko apne strong secret se badlo.
+Local enquiries data/ folder mein save hoti hain. data/ ko public GitHub par upload mat karna.
+
+Production deployment ke liye PostgreSQL DATABASE_URL configure karna zaroori hai.
+Local JSON storage sirf local testing ke liye hai; cloud par persistent database use karo.
